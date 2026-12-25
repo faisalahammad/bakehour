@@ -359,6 +359,96 @@ kbd {
 	width: 2rem;
 }
 
+/* Oven timeline
+--------------------------------------------- */
+
+.wp-block-group[class*="is-style-bakehour-warm-"] {
+	--bakehour-warm: 100%;
+	box-sizing: border-box;
+	padding-block-end: 1.75rem;
+	padding-inline-start: 3.25rem;
+	position: relative;
+}
+
+.wp-block-group.is-style-bakehour-warm-medium {
+	--bakehour-warm: 70%;
+}
+
+.wp-block-group.is-style-bakehour-warm-short {
+	--bakehour-warm: 40%;
+}
+
+.wp-block-group.is-style-bakehour-warm-none {
+	--bakehour-warm: 0%;
+	padding-block-end: 0;
+}
+
+/* The rail, then the part of it that is still warm. */
+.wp-block-group[class*="is-style-bakehour-warm-"]::before,
+.wp-block-group[class*="is-style-bakehour-warm-"]::after {
+	background-color: currentcolor;
+	content: "";
+	inset-block: 0;
+	inset-inline-start: 0.9375rem;
+	position: absolute;
+	width: 2px;
+}
+
+.wp-block-group[class*="is-style-bakehour-warm-"]::after {
+	background-color: var(--wp--preset--color--warm);
+	height: max(0px, var(--bakehour-warm) - 0.375rem);
+	inset-block-end: auto;
+	inset-inline-start: 0;
+	width: 2rem;
+}
+
+.wp-block-group[class*="is-style-bakehour-warm-"] > * {
+	margin-block: 0;
+}
+
+.wp-block-group[class*="is-style-bakehour-warm-"] > * + * {
+	margin-block-start: 0.5rem;
+}
+
+@media (min-width: 1080px) {
+
+	.wp-block-group[class*="is-style-bakehour-warm-"] {
+		--bakehour-rail: 11.875rem;
+		align-items: start;
+		column-gap: 2rem;
+		display: grid;
+		grid-template-columns: 14.375rem minmax(0, 1fr) 20rem 7.5rem;
+		min-height: 8.25rem;
+		padding-block-end: 1rem;
+		padding-inline-start: 0;
+	}
+
+	.wp-block-group:is(.is-style-bakehour-warm-medium, .is-style-bakehour-warm-short) {
+		min-height: 12.5rem;
+	}
+
+	.wp-block-group.is-style-bakehour-warm-none {
+		min-height: 0;
+		padding-block-end: 0;
+	}
+
+	.wp-block-group[class*="is-style-bakehour-warm-"]::before {
+		inset-inline-start: calc(var(--bakehour-rail) + 0.9375rem);
+	}
+
+	.wp-block-group[class*="is-style-bakehour-warm-"]::after {
+		inset-inline-start: var(--bakehour-rail);
+	}
+
+	.wp-block-group[class*="is-style-bakehour-warm-"] > * + * {
+		margin-block-start: 0;
+	}
+
+	.wp-block-group[class*="is-style-bakehour-warm-"] > :nth-child(4) {
+		text-align: end;
+	}
+}
+
 /* Post lists
 --------------------------------------------- */
 
