@@ -358,3 +358,66 @@ kbd {
 	height: 1.25rem;
 	width: 2rem;
 }
+
+/* Header and footer
+--------------------------------------------- */
+
+.bakehour-header {
+	align-items: center;
+	display: flex;
+	flex-direction: row-reverse;
+	gap: 1rem 2rem;
+	justify-content: space-between;
+}
+
+.bakehour-header > * {
+	margin-block: 0;
+	min-width: 0;
+}
+
+.bakehour-header .wp-block-navigation .wp-block-navigation-item__content {
+	padding-block: 0.6rem;
+}
+
+.wp-block-navigation .current-menu-item > a {
+	font-weight: 700;
+	text-decoration: underline;
+}
+
+.wp-block-navigation__responsive-container-open,
+.wp-block-navigation__responsive-container-close {
+	align-items: center;
+	display: flex;
+	height: 2.75rem;
+	justify-content: center;
+	width: 2.75rem;
+}
+
+@media (min-width: 600px) {
+
+	.wp-block-navigation__responsive-container-open:not(.always-shown) {
+		display: none;
+	}
+}
+
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item {
+	font-size: var(--wp--preset--font-size--heading);
+	font-weight: 800;
+	letter-spacing: -0.03em;
+	line-height: 1.1;
+}
+
+@media (min-width: 1080px) {
+
+	.bakehour-header {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) 20rem;
+	}
+}
+
+.wp-block-site-title.bakehour-plain-title {
+	font-size: inherit;
+	font-weight: 400;
+	letter-spacing: 0;
+	line-height: inherit;
+}
