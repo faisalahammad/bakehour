@@ -582,3 +582,27 @@ kbd {
 	letter-spacing: 0;
 	line-height: inherit;
 }
+
+/* Forms
+--------------------------------------------- */
+
+input:where([type="text"], [type="email"], [type="url"], [type="search"], [type="password"], [type="tel"], [type="number"]),
+textarea,
+select {
+	background-color: var(--wp--preset--color--base);
+	border: 2px solid var(--wp--preset--color--contrast);
+	border-radius: 0;
+	box-sizing: border-box;
+	color: var(--wp--preset--color--contrast);
+	font: inherit;
+	min-height: 3.25rem;
+	padding: 0.7rem 0.9rem;
+}
+
+.wp-block-search .wp-block-search__input {
+	border: 2px solid var(--wp--preset--color--contrast);
+}
+
+:is(.has-early-text-color, .has-late-text-color) .wp-block-search .wp-block-search__input {
+	border-color: currentcolor;
+}
