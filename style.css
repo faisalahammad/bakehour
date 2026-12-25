@@ -359,6 +359,52 @@ kbd {
 	width: 2rem;
 }
 
+/* Post lists
+--------------------------------------------- */
+
+.wp-block-post-excerpt__excerpt {
+	margin: 0;
+}
+
+.is-style-bakehour-rows > .wp-block-post {
+	border-block-start: 1px solid color-mix(in srgb, currentcolor 40%, transparent);
+	padding-block: 2rem;
+}
+
+.is-style-bakehour-list > .wp-block-post + .wp-block-post {
+	margin-block-start: 1.25rem;
+}
+
+.is-style-bakehour-list > .wp-block-post > * {
+	margin-block: 0;
+}
+
+.is-style-bakehour-list > .wp-block-post > * + * {
+	margin-block-start: 0.25rem;
+}
+
+.is-style-bakehour-list .wp-block-post-title a {
+	text-decoration: underline;
+}
+
+.wp-block-query-pagination a {
+	padding-block: 0.5rem;
+}
+
+.wp-block-query-pagination .page-numbers {
+	align-items: center;
+	display: inline-flex;
+	height: 2.75rem;
+	justify-content: center;
+	min-width: 2.75rem;
+	padding: 0;
+}
+
+.wp-block-query-pagination .page-numbers.current {
+	background-color: var(--wp--preset--color--contrast);
+	color: var(--wp--preset--color--base);
+}
+
 /* Header and footer
 --------------------------------------------- */
 
