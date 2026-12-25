@@ -9,17 +9,23 @@ A WordPress block theme for neighborhood bakeries. The homepage moves from night
 
 ## Pages
 
-| Menu | Bake |
+| Menu | Single bake |
 |---|---|
 | ![Menu page with a timeline and colored bars](.github/images/menu.png) | ![Page for one bake with its times and prices](.github/images/bake.png) |
-| **Visit** | **Post** |
-| ![Visit page with opening hours](.github/images/visit.png) | ![Blog post with a quote on a colored band](.github/images/post.png) |
+| **Visit** | **About** |
+| ![Visit page with opening and holiday hours](.github/images/visit.png) | ![About page with the story and the morning timetable](.github/images/about.png) |
+| **Blog** | **Single post** |
+| ![Blog page with posts on bands from dark to light](.github/images/blog.png) | ![Blog post with a quote on a colored band](.github/images/post.png) |
+| **Archive** | **Search** |
+| ![Category page with a ruled list of posts](.github/images/archive.png) | ![Search results with a search form](.github/images/search.png) |
+| **Not found** |   |
+| ![Not found page with a search form and recent posts](.github/images/not-found.png) |   |
 
 ## On a phone
 
-| Home | Menu | Bake |
-|---|---|---|
-| ![Homepage on a phone](.github/images/phone-home.png) | ![Menu on a phone](.github/images/phone-menu.png) | ![Bake on a phone](.github/images/phone-bake.png) |
+| Home | Menu | Bake | Blog |
+|---|---|---|---|
+| ![Homepage on a phone](.github/images/phone-home.png) | ![Menu on a phone](.github/images/phone-menu.png) | ![Bake on a phone](.github/images/phone-bake.png) | ![Blog on a phone](.github/images/phone-blog.png) |
 
 ## Style variations
 
