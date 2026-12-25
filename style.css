@@ -1,0 +1,120 @@
+/*
+Theme Name: Bakehour
+Author: Faisal Ahammad
+Author URI: https://faisalahammad.com
+Description: A bakery theme that follows the day. The homepage moves from night to daylight, one color band for each bake, and the menu runs on a timeline that shows what is still warm. It looks finished without a single photo and is built only with core blocks, patterns and block styles.
+Version: 0.1.0
+Requires at least: 6.9
+Tested up to: 7.2
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: bakehour
+Tags: food-and-drink, one-column, two-columns, three-columns, block-patterns, block-styles, custom-colors, custom-menu, editor-style, featured-images, full-site-editing, full-width-template, style-variations, template-editing, threaded-comments, translation-ready, wide-blocks
+
+Bakehour is distributed under the terms of the GNU GPL.
+*/
+
+/* Base
+--------------------------------------------- */
+
+body {
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	overflow-wrap: break-word;
+}
+
+/* Keep older content, embeds and long words inside the page. */
+:where(iframe, embed, object, video, .wp-caption) {
+	max-width: 100%;
+}
+
+.wp-caption {
+	max-width: 100%;
+}
+
+.wp-caption img {
+	height: auto;
+	max-width: 100%;
+}
+
+:where(pre, .wp-block-table) {
+	overflow-x: auto;
+}
+
+a {
+	text-underline-offset: 0.2em;
+}
+
+a:hover {
+	text-decoration-thickness: 3px;
+}
+
+:where(a, button, input, textarea, select, summary, [tabindex]):focus-visible {
+	outline: 3px solid currentcolor;
+	outline-offset: 4px;
+}
+
+h1,
+h2,
+h3 {
+	overflow-wrap: break-word;
+	text-wrap: balance;
+}
+
+:not(pre) > code,
+kbd {
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	font-size: 0.9em;
+}
+
+.wp-block-code code {
+	overflow-wrap: normal;
+	white-space: pre;
+}
+
+/* The two largest sizes are always heavy, unless a block sets its own weight. */
+:where(.has-heading-font-size, .has-headline-font-size, .has-display-font-size) {
+	font-weight: 800;
+}
+
+.has-heading-font-size,
+.has-headline-font-size,
+.has-display-font-size {
+	letter-spacing: -0.03em;
+	line-height: 1.02;
+}
+
+.has-display-font-size {
+	letter-spacing: -0.035em;
+	line-height: 0.98;
+}
+
+/* Alignment and quotes in content from the classic editor. */
+:where(p, li, dd) > :is(img, a).alignleft,
+.wp-block-post-content .wp-caption.alignleft {
+	float: left;
+	margin-inline-end: 1.5rem;
+}
+
+:where(p, li, dd) > :is(img, a).alignright,
+.wp-block-post-content .wp-caption.alignright {
+	float: right;
+	margin-inline-start: 1.5rem;
+}
+
+:where(p) > :is(img, a).aligncenter {
+	display: block;
+	margin-inline: auto;
+}
+
+:is(.wp-block-post-content, .wp-block-comment-content) > blockquote:not([class]) {
+	border-block: 2px solid;
+	margin-inline: 0;
+	padding-block: 1.25rem;
+}
+
+/* The header, main content and footer sit directly against each other. */
+.wp-site-blocks > * {
+	margin-block-start: 0;
+}
