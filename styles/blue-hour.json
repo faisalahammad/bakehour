@@ -1,0 +1,76 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Blue Hour",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"name": "Page",
+					"slug": "base",
+					"color": "#F6F6FB"
+				},
+				{
+					"name": "Text",
+					"slug": "contrast",
+					"color": "#1B2548"
+				},
+				{
+					"name": "Text on early bands",
+					"slug": "early-text",
+					"color": "#F6F6FB"
+				},
+				{
+					"name": "Text on late bands",
+					"slug": "late-text",
+					"color": "#1B2548"
+				},
+				{
+					"name": "Still warm",
+					"slug": "warm",
+					"color": "#FFB48A"
+				},
+				{
+					"name": "Before dawn",
+					"slug": "band-1",
+					"color": "#10162E"
+				},
+				{
+					"name": "First loaf",
+					"slug": "band-2",
+					"color": "#1B2548"
+				},
+				{
+					"name": "Early",
+					"slug": "band-3",
+					"color": "#2C3A6B"
+				},
+				{
+					"name": "Morning",
+					"slug": "band-4",
+					"color": "#475793"
+				},
+				{
+					"name": "Sunrise",
+					"slug": "band-5",
+					"color": "#FFB48A"
+				},
+				{
+					"name": "Mid morning",
+					"slug": "band-6",
+					"color": "#FFC7A6"
+				},
+				{
+					"name": "Noon",
+					"slug": "band-7",
+					"color": "#FFDAC4"
+				},
+				{
+					"name": "Afternoon",
+					"slug": "band-8",
+					"color": "#FFEDE2"
+				}
+			]
+		}
+	}
+}

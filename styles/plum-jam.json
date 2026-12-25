@@ -1,0 +1,76 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Plum Jam",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"name": "Page",
+					"slug": "base",
+					"color": "#FBF7F9"
+				},
+				{
+					"name": "Text",
+					"slug": "contrast",
+					"color": "#431A36"
+				},
+				{
+					"name": "Text on early bands",
+					"slug": "early-text",
+					"color": "#FBF7F9"
+				},
+				{
+					"name": "Text on late bands",
+					"slug": "late-text",
+					"color": "#431A36"
+				},
+				{
+					"name": "Still warm",
+					"slug": "warm",
+					"color": "#F9A94B"
+				},
+				{
+					"name": "Before dawn",
+					"slug": "band-1",
+					"color": "#2A0F22"
+				},
+				{
+					"name": "First loaf",
+					"slug": "band-2",
+					"color": "#431A36"
+				},
+				{
+					"name": "Early",
+					"slug": "band-3",
+					"color": "#642A50"
+				},
+				{
+					"name": "Morning",
+					"slug": "band-4",
+					"color": "#87406D"
+				},
+				{
+					"name": "Sunrise",
+					"slug": "band-5",
+					"color": "#F9A94B"
+				},
+				{
+					"name": "Mid morning",
+					"slug": "band-6",
+					"color": "#FBBE76"
+				},
+				{
+					"name": "Noon",
+					"slug": "band-7",
+					"color": "#FDD5A3"
+				},
+				{
+					"name": "Afternoon",
+					"slug": "band-8",
+					"color": "#FEEBD2"
+				}
+			]
+		}
+	}
+}

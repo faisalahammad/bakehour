@@ -1,0 +1,76 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Night Shift",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"name": "Page",
+					"slug": "base",
+					"color": "#0F241C"
+				},
+				{
+					"name": "Text",
+					"slug": "contrast",
+					"color": "#F5F7F3"
+				},
+				{
+					"name": "Text on early bands",
+					"slug": "early-text",
+					"color": "#17352A"
+				},
+				{
+					"name": "Text on late bands",
+					"slug": "late-text",
+					"color": "#F5F7F3"
+				},
+				{
+					"name": "Still warm",
+					"slug": "warm",
+					"color": "#F6CF4A"
+				},
+				{
+					"name": "Before dawn",
+					"slug": "band-1",
+					"color": "#FBF3D0"
+				},
+				{
+					"name": "First loaf",
+					"slug": "band-2",
+					"color": "#FBE8A6"
+				},
+				{
+					"name": "Early",
+					"slug": "band-3",
+					"color": "#F9DC78"
+				},
+				{
+					"name": "Morning",
+					"slug": "band-4",
+					"color": "#F6CF4A"
+				},
+				{
+					"name": "Sunrise",
+					"slug": "band-5",
+					"color": "#3D6B54"
+				},
+				{
+					"name": "Mid morning",
+					"slug": "band-6",
+					"color": "#27503F"
+				},
+				{
+					"name": "Noon",
+					"slug": "band-7",
+					"color": "#1D4033"
+				},
+				{
+					"name": "Afternoon",
+					"slug": "band-8",
+					"color": "#17352A"
+				}
+			]
+		}
+	}
+}
