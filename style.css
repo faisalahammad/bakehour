@@ -118,3 +118,243 @@ kbd {
 .wp-site-blocks > * {
 	margin-block-start: 0;
 }
+
+/* Colored bands
+--------------------------------------------- */
+
+.has-band-1-background-color {
+	--bakehour-band: var(--wp--preset--color--band-1);
+}
+
+.has-band-2-background-color {
+	--bakehour-band: var(--wp--preset--color--band-2);
+}
+
+.has-band-3-background-color {
+	--bakehour-band: var(--wp--preset--color--band-3);
+}
+
+.has-band-4-background-color {
+	--bakehour-band: var(--wp--preset--color--band-4);
+}
+
+.has-band-5-background-color {
+	--bakehour-band: var(--wp--preset--color--band-5);
+}
+
+.has-band-6-background-color {
+	--bakehour-band: var(--wp--preset--color--band-6);
+}
+
+.has-band-7-background-color {
+	--bakehour-band: var(--wp--preset--color--band-7);
+}
+
+.has-band-8-background-color {
+	--bakehour-band: var(--wp--preset--color--band-8);
+}
+
+/* Browser zoom can leave a thin gap between two bands. Each band covers the gap above it. */
+.wp-block-group.alignfull[class*="has-band-"],
+.is-style-bakehour-daybreak > .wp-block-post,
+.bakehour-post-nav > .wp-block-post-navigation-link {
+	box-shadow: 0 -1px 0 var(--bakehour-band);
+}
+
+/* Buttons on a band swap the text and band colors. */
+:is(.has-band-1-background-color, .has-band-2-background-color, .has-band-3-background-color, .has-band-4-background-color) .wp-element-button {
+	background-color: var(--wp--preset--color--early-text);
+	border-color: var(--wp--preset--color--early-text);
+	color: var(--wp--preset--color--band-1);
+}
+
+:is(.has-band-5-background-color, .has-band-6-background-color, .has-band-7-background-color, .has-band-8-background-color) .wp-element-button {
+	background-color: var(--wp--preset--color--late-text);
+	border-color: var(--wp--preset--color--late-text);
+	color: var(--wp--preset--color--band-8);
+}
+
+:is(.has-early-text-color, .has-late-text-color) .wp-element-button:hover {
+	background-color: transparent;
+	color: inherit;
+}
+
+/* Posts take the band colors in order, then start again. */
+.wp-block-post-template[class*="is-style-bakehour-"] {
+	list-style: none;
+	margin-block: 0;
+	padding: 0;
+}
+
+.wp-block-post-template[class*="is-style-bakehour-"] > .wp-block-post {
+	margin: 0;
+}
+
+.is-style-bakehour-daybreak > .wp-block-post {
+	--bakehour-band: var(--wp--preset--color--band-2);
+	background-color: var(--bakehour-band);
+	color: var(--wp--preset--color--early-text);
+}
+
+.is-style-bakehour-daybreak > .wp-block-post:nth-child(6n + 2) {
+	--bakehour-band: var(--wp--preset--color--band-3);
+}
+
+.is-style-bakehour-daybreak > .wp-block-post:nth-child(6n + 3) {
+	--bakehour-band: var(--wp--preset--color--band-4);
+}
+
+.is-style-bakehour-daybreak > .wp-block-post:nth-child(6n + 4) {
+	--bakehour-band: var(--wp--preset--color--band-5);
+	color: var(--wp--preset--color--late-text);
+}
+
+.is-style-bakehour-daybreak > .wp-block-post:nth-child(6n + 5) {
+	--bakehour-band: var(--wp--preset--color--band-6);
+	color: var(--wp--preset--color--late-text);
+}
+
+.is-style-bakehour-daybreak > .wp-block-post:nth-child(6n + 6) {
+	--bakehour-band: var(--wp--preset--color--band-7);
+	color: var(--wp--preset--color--late-text);
+}
+
+/* Columns
+--------------------------------------------- */
+
+.wp-block-columns[class*="is-style-bakehour-"] {
+	display: grid;
+	gap: 1rem 2rem;
+	grid-template-columns: minmax(0, 1fr);
+	margin-block-end: 0;
+}
+
+.wp-block-columns[class*="is-style-bakehour-"] > .wp-block-column {
+	min-width: 0;
+	width: auto;
+}
+
+.wp-block-columns.is-style-bakehour-day > .wp-block-column > * + * {
+	margin-block-start: 0.5rem;
+}
+
+.wp-block-columns.is-style-bakehour-day > .wp-block-column:nth-child(2) > * + * {
+	margin-block-start: var(--wp--preset--spacing--40);
+}
+
+.wp-block-columns.is-style-bakehour-halves,
+.wp-block-columns.is-style-bakehour-beside {
+	row-gap: var(--wp--preset--spacing--50);
+}
+
+.wp-block-columns.is-style-bakehour-day > .wp-block-column:empty {
+	display: none;
+}
+
+@media (min-width: 700px) {
+
+	.wp-block-columns.is-style-bakehour-halves {
+		column-gap: clamp(2rem, 5vw, 4rem);
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.wp-block-columns.is-style-bakehour-day {
+		grid-template-columns: 8rem minmax(0, 1fr);
+	}
+
+	.wp-block-columns.is-style-bakehour-day > .wp-block-column:nth-child(n + 2) {
+		grid-column: 2;
+	}
+
+	.wp-block-columns.is-style-bakehour-day > .wp-block-column:first-child {
+		align-self: start;
+		grid-row: 1 / span 2;
+	}
+}
+
+@media (min-width: 1080px) {
+
+	.wp-block-columns.is-style-bakehour-day {
+		grid-template-columns: 11.875rem minmax(0, 1fr) 20rem;
+	}
+
+	.wp-block-columns.is-style-bakehour-day > .wp-block-column:first-child {
+		grid-row: auto;
+	}
+
+	.wp-block-columns.is-style-bakehour-day > .wp-block-column:nth-child(3) {
+		grid-column: 3;
+	}
+
+	.wp-block-columns.is-style-bakehour-day > .wp-block-column:last-child:nth-child(2) {
+		grid-column: 2 / 4;
+	}
+
+	.wp-block-columns.is-style-bakehour-day > .wp-block-column.is-vertically-aligned-center:first-child {
+		align-self: center;
+	}
+
+	.wp-block-columns.is-style-bakehour-day > .wp-block-column.is-vertically-aligned-bottom:first-child {
+		align-self: end;
+	}
+
+	.wp-block-columns.is-style-bakehour-beside {
+		grid-template-columns: minmax(0, 1fr) 20rem;
+	}
+}
+
+/* Text column that lines up with the names in the bands. */
+@media (min-width: 1080px) {
+
+	.bakehour-offset {
+		--wp--style--root--padding-left: calc(max(5.714vw - 0.143rem, (100vw - 80rem) / 2) + 13.875rem);
+	}
+}
+
+.bakehour-prose:not(:empty) {
+	padding-block: var(--wp--preset--spacing--60);
+}
+
+.bakehour-prose > :is(h2, h3, h4):not(:first-child) {
+	margin-top: 1.6em;
+}
+
+/* Small texts
+--------------------------------------------- */
+
+.is-style-bakehour-time {
+	font-size: var(--wp--preset--font-size--title);
+	font-variant-numeric: tabular-nums;
+	font-weight: 600;
+	letter-spacing: -0.01em;
+	line-height: 1.1;
+}
+
+.is-style-bakehour-time a {
+	text-decoration: none;
+}
+
+.is-style-bakehour-time a:hover {
+	text-decoration: underline;
+}
+
+.is-style-bakehour-tagline {
+	font-size: clamp(2rem, 1.814rem + 0.762vw, 2.5rem);
+	font-weight: 500;
+	letter-spacing: -0.02em;
+	line-height: 1.1;
+}
+
+.is-style-bakehour-key {
+	align-items: center;
+	display: flex;
+	gap: 0.75rem;
+}
+
+.is-style-bakehour-key::before {
+	background-color: var(--wp--preset--color--warm);
+	content: "";
+	flex: none;
+	height: 1.25rem;
+	width: 2rem;
+}
