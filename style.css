@@ -583,6 +583,62 @@ kbd {
 	line-height: inherit;
 }
 
+/* Post navigation
+--------------------------------------------- */
+
+.bakehour-post-nav > .wp-block-post-navigation-link {
+	--bakehour-band: var(--wp--preset--color--band-4);
+	background-color: var(--bakehour-band);
+	color: var(--wp--preset--color--early-text);
+	display: grid;
+	gap: 0.5rem 2rem;
+	margin-block: 0;
+	overflow-wrap: anywhere;
+	padding: 2rem var(--wp--style--root--padding-right) 2rem max(var(--wp--style--root--padding-right), (100% - 80rem) / 2);
+	position: relative;
+	text-align: start;
+}
+
+.bakehour-post-nav > .post-navigation-link-previous {
+	--bakehour-band: var(--wp--preset--color--band-7);
+	color: var(--wp--preset--color--late-text);
+}
+
+.bakehour-post-nav > .wp-block-post-navigation-link:empty {
+	display: none;
+}
+
+.bakehour-post-nav a {
+	font-size: var(--wp--preset--font-size--title);
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	line-height: 1.1;
+}
+
+/* The whole band is clickable. */
+.bakehour-post-nav a::after {
+	content: "";
+	inset: 0;
+	position: absolute;
+}
+
+.bakehour-post-nav a:focus-visible {
+	outline: 0;
+}
+
+.bakehour-post-nav a:focus-visible::after {
+	outline: 3px solid currentcolor;
+	outline-offset: -8px;
+}
+
+@media (min-width: 1080px) {
+
+	.bakehour-post-nav > .wp-block-post-navigation-link {
+		align-items: baseline;
+		grid-template-columns: 11.875rem minmax(0, 1fr);
+	}
+}
+
 /* Forms
 --------------------------------------------- */
 
@@ -605,4 +661,64 @@ select {
 
 :is(.has-early-text-color, .has-late-text-color) .wp-block-search .wp-block-search__input {
 	border-color: currentcolor;
+}
+
+/* Comments
+--------------------------------------------- */
+
+.wp-block-comment-template {
+	list-style: none;
+	padding: 0;
+}
+
+.wp-block-comment-template ol {
+	list-style: none;
+	padding-inline-start: clamp(1rem, 4vw, 2.5rem);
+}
+
+.wp-block-comment-template li {
+	margin: 0;
+}
+
+/* Deep replies stop moving to the right on small screens. */
+@media (max-width: 781px) {
+
+	.wp-block-comment-template ol ol ol {
+		padding-inline-start: 0;
+	}
+}
+
+.wp-block-comment-template .wp-block-group {
+	min-width: 0;
+}
+
+:is(.wp-block-comment-content, .wp-block-comment-author-name) {
+	overflow-wrap: anywhere;
+	overflow-x: auto;
+}
+
+.comment-respond {
+	border-block-start: 2px solid;
+	margin-top: var(--wp--preset--spacing--50);
+	padding-block-start: var(--wp--preset--spacing--50);
+}
+
+.comment-reply-title {
+	margin-block-start: 0;
+}
+
+.comment-form label {
+	display: block;
+	margin-bottom: 0.35rem;
+}
+
+.wp-block-post-comments-form .comment-form :is(input:not([type="submit"], [type="checkbox"]), textarea) {
+	border: 2px solid var(--wp--preset--color--contrast);
+	width: 100%;
+}
+
+.comment-form .comment-form-cookies-consent {
+	align-items: baseline;
+	display: flex;
+	gap: 0.6rem;
 }
